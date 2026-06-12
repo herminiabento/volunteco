@@ -1,0 +1,4 @@
+volunteers/
+hosts/
+projects/
+!.gitignore
